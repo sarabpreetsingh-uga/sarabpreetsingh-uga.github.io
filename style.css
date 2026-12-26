@@ -153,3 +153,8 @@ nav a[aria-current="page"]{text-decoration:underline;text-decoration-thickness:2
 body:not(.home-page) .skip:focus{position:fixed}
 @media(max-width:600px){body:not(.home-page) header{position:relative}nav a[aria-current="page"]{text-underline-offset:4px}}
 @media print{body{display:block}main{display:block!important}body:not(.home-page) header{display:none!important}}
+
+/* Personal logo only; original Version 53 header layout retained. */
+header .brand{display:inline-flex;align-items:center;gap:9px}
+header .brand-logo{display:block;width:48px;height:auto;flex:none;object-fit:contain}
+@media(max-width:600px){header .brand-logo{width:40px}}
